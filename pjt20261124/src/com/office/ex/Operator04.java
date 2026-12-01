@@ -1,0 +1,102 @@
+package com.office.ex;
+
+public class Operator04 {
+	public static void main(String[] args) {
+		/*논리 연산자 : 피연산자의 논리 값을 이용해서 연산을 진행한다.
+		 * &&(and) : 피연산자 모두 true인 경우에는 결과값이 true이다.
+		 * ||(or) : 피연산자중 하나이상의 값이 true인 경우 결과값이 true이다.
+		 * !(not) : 현재 상태를 부정하는 연산자이다.
+		 */
+		System.out.println((10 < 20 && 1 < 2)); // true && true -> true
+		System.out.println((10 < 20 && 1 > 2)); // true && false -> false
+		System.out.println((10 > 20 && 1 > 2)); // false && false -> false
+		
+		System.out.println((10 < 20 || 1 < 2)); // true || true -> true
+		System.out.println((10 < 20 || 1 > 2)); // true || false -> true
+		System.out.println((10 > 20 || 1 > 2)); // false || false -> false
+		
+		boolean result = (10 < 20) && (20 < 30) && (30 > 10);
+		System.out.println("result:" + result);
+		
+		/*
+		 * &&, || 연산자 우선순위가 다르다. (&& > ||)
+		 */
+		
+		int num1 = 10;
+		int num2 = 20;
+		int num3 = 30;
+		
+		boolean rst = (num1 < num3) || (num2 < num3) && (num1 > num3);
+		System.out.println("rst:" + rst);
+		
+		/*
+		 * 삼항(조건식) 연산자
+		 */
+		
+		int passScore = 80;
+		int myScore = 90;
+		
+		String resultForExample = myScore >= passScore ? "SUCCESS" : "FAIL";
+		System.out.println("resultForExample:" + resultForExample);
+		
+		/*
+		 * Q1) 수온 계산기 프로그램 만들기
+		 * 해수면에서 10m 내려갈 때만다 수온이 0.7도씩 내려간다고 가정할 때, 
+		 * 사용자가 수심을 입력하면 수온을 출력하는 프로그램을 만들어 보자.
+		 * (단, 해수면의 온도는 20도이다.)
+		 */
+		
+		/*
+		 * Q2) 자동자 주행 거리 계산기 프로그램 만들기
+		 * 속도와 시간을 입력하면 자동차의 주행 거리를 구하는 프로그램을 만들자.
+		 */
+		
+		/*
+		 * Q3) 업무 컴퓨터 수량 파악
+		 * A회사는 3대의 컴퓨터로 8시간을 일하면 하루 업무를 처리할 수 있습니다.
+		 * 그런데 단축 근무를 하게 되어 근무 시간이 줄게 되었다면 몇 대의 컴퓨터가 더 필요할까요? 
+		 * 근무 시간을 입력하면 필요한 컴퓨터 수량을 파악하는 프로그램을 만들자.
+		 * 
+		 * 근무시간 8 -> 5 추가로 필요한 컴퓨터 수량 ?
+		 * 근무시간 8 -> 4 추가로 필요한 컴퓨터 수량 6대
+		 * 근무시간 8 -> 3 추가로 필요한 컴퓨터 수량 ?대
+		 */
+		
+		/*
+		 * Q4) 사용자가 가로와 세로의 길이를 입력하면 
+		 *     사각형과 삼각형의 넓이를 출력하는 프로그램을 만들자.
+		 */
+		
+		/*
+		 * Q5) 사용자가 현재 시간(hour), 분(minute), 초(seconde)를 입력하면
+		 *     초로 환산된 시간이 출력되는 프로그램을 만들자!
+		 */
+		
+		/*
+		 * Q6) 학생의 국어, 영어, 수학 점수를 입력하면
+		 *     총점과 평균을 출력하는 프로그램을 만들자.
+		 */
+		
+		/*
+		 * Q7) 밤 최저 기온과 낮 최고 기온을 입력하면 일교차를 출력하는 프로그램을 만드시오.
+		 */
+		
+		/*
+		 * Q8) 사용자가 길이(cm)를 입력하면 inch로 환산하는 프로그램을 만드시오(단, 1cm는 0.39inch로 한다).
+		 */
+		
+		/*
+		 * Q9) DW마트는 수입과 지출을 입력하면 흑자인지 적자인지 판별하는 프로그램을 도입하려고 합니다.
+			   마트 수익 결과를 알려주는 프로그램을 만들어봅시다
+		 */
+		
+		/*
+		 * Q10) DW 놀이동산은 어린이용 범퍼카의 사용 기준을 ‘신장이 120cm 이상이고 170cm 미만인 어린이’
+				라고 규정하였습니다. 어린이용 범퍼카를 탑승할 수 있는지 여부를 알려주는 프로그램을 만들어봅시다
+				(탑승 가능은 true, 탑승 불가능은 false를 출력합니다).
+		 */
+		
+		
+	}
+
+}
