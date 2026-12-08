@@ -18,6 +18,7 @@ public class Condition_if {
 		int myScore = 90;
 		if (myScore >= 80) {
 			System.out.println("상을 받는다.");
+			System.out.println("이름 : \r홍길동");
 		}
 		
 //		로그인 : ID와 PW가 일치하면 "로그인 성공"을 출력하고,
