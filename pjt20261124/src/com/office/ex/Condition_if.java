@@ -17,21 +17,21 @@ public class Condition_if {
 //		나의 시험 성적이 80이상이면 상을 받는다.
 		int myScore = 90;
 		if (myScore >= 80) {
-			System.out.println("상을 받는다.");
-			System.out.println("이름 : \r홍길동");
+			System.out.println("상을 받는다!!");
 		}
 		
 //		로그인 : ID와 PW가 일치하면 "로그인 성공"을 출력하고,
 //		그렇지 않으면 "로그인 실패"를 출력하자.
 		
-		String myId = "gildong";
-		String myPw = "1234";
+		String memID = "gildong";
+		String memPW = "1234";
 		
-		if (myId.equals("gildong") && myPw.equals("1234")) {
+		if (memID.equals("gildong") && memPW.equals("1234")) {
 			System.out.println("LOGIN SUCCESS!!");
 		} else {
-			System.out.println("LOGIN FAIL!!");
+			System.out.println("LOGIN FAIL");
 		}
+		
 		
 		/*
 		 * if ~else if문 : 다중 비교
@@ -43,18 +43,19 @@ public class Condition_if {
 		 * 시험성적이 60미만이면 'F'학점
 		 */
 		
-		myScore = 70;
+		myScore = 90;
+		
 		if (myScore >= 90) {
 			System.out.println("A");
-		} else if(myScore >= 80 && myScore < 90) {
+		} else if (myScore >= 80 && myScore < 90){
 			System.out.println("B");
-		} else if(myScore >= 70 && myScore < 80) {
+		} else if (myScore >= 70 && myScore < 80){
 			System.out.println("C");
-		} else if(myScore >= 60 && myScore < 70) {
+		} else if (myScore >= 60 && myScore < 70){
 			System.out.println("D");
 		} else {
 			System.out.println("F");
+			}
 		}
-	}
 
 }

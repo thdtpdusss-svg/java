@@ -27,7 +27,7 @@ public class Operator04 {
 		int num3 = 30;
 		
 		boolean rst = (num1 < num3) || (num2 < num3) && (num1 > num3);
-		System.out.println("rst:" + rst);
+		System.out.println("rst결과:" + rst);
 		
 		/*
 		 * 삼항(조건식) 연산자

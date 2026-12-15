@@ -13,22 +13,25 @@ public class Condition_switch {
 		 * VVIP : 가입기간 10년 초과
 		 */
 		
-		String userGrade = "NORMAL";
-		
-		switch(userGrade) {
-		case "NORMAL":
-			System.out.println("가입기간 5년 이하");
-			break;
-		case "VIP":
-			System.out.println("가입기간 5년 초과 10년 이하");
-			break;
-		case "VVIP":
-			System.out.println("가입기간 10년 초과");
-			break;
-		default:
-			System.out.println("나머지 경우");
-			break;
-		}
+		String userGrade = "VIP";
+				
+			switch (userGrade) {
+			case "NORMAL":
+				System.out.println("가입기간 5년 이하");
+				break;
+			
+			case "VIP" :
+				System.out.println("가입기간 5년 초과 10년 이하");
+				break;
+				
+			case "VVIP" :
+				System.out.println("가입기간 10년 초과");
+				break;
+
+			default:
+				System.out.println("회원이 되어주세요");
+				break;
+			}
 		
 		
 		/*
@@ -39,24 +42,24 @@ public class Condition_switch {
 		
 		Scanner scanner = new Scanner(System.in);
 		
-		System.out.println("Select the system mode you want.");
-		System.out.println("1. Power saving mode");
-		System.out.println("2. System shutdown");
-		System.out.println("3. System restart");
+		System.out.println("Select the system mode you want?");
+		System.out.println("1. saving mode");
+		System.out.println("2. shutdown");
+		System.out.println("3. restart");
 		
-		int sstCtlNum = scanner.nextInt();
+		int selectNum = scanner.nextInt();
 		
-		switch (sstCtlNum) {
+		switch (selectNum) {
 		case 1:
-			System.out.println("do - Power saving mode");
+			System.out.println("do-savig mode");
 			break;
 			
 		case 2:
-			System.out.println("do - System shutdown");
+			System.out.println("do-shutdown");
 			break;
 			
 		case 3:
-			System.out.println("do - System restart");
+			System.out.println("do-restart");
 			break;
 		}
 		

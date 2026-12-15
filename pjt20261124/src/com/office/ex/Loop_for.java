@@ -13,26 +13,26 @@ public class Loop_for {
 		 * for (초기값; 조건식; 단계) {
 		 * 반복 실행문
 		 * }
-		 * 1~10까지의 정수를 출력하자
+		 * 1~9까지의 정수를 출력하자
 		 */
-		/*
-		for (int i = 1; i <= 10; i++) {
-			System.out.println("i:"+ i);
+		
+		for (int i = 1; i < 10; i++) {
+			System.out.println("i:" + i);
 		}
 		
 //		사용자가 원하는 구구단을 출력하자
-		int userData = 7;
+		int userNum = 9;
 		for (int i = 1; i < 10; i++) {
-			System.out.printf("%d * %d = %d\n", userData, i, (userData * i) );
+			System.out.printf("%d * %d = %d\n", userNum, i, (userNum*i));
 		}
 		
 //		중첩 for문
 		for (int i = 2; i < 10; i++) {
-			for (int j = 1; j<10; j++) {
+			for (int j = 1; j < 10; j++) {
 				System.out.printf("%d * %d = %d\n", i, j, (i*j));
 			}
 		}
-		*/
+		
 //		구구단 가로로 출력
 		for (int i = 1; i < 10; i++) {
 			for (int j = 2; j<10; j++) {
