@@ -1,22 +1,23 @@
 package com.office.ex.member;
 
 public class MemberDto {
-	
+
 	private String memId;
 	private String memPw;
 	private String memMail;
 	private String memPhone;
 	
 	public MemberDto() {
+
 	}
 	
-	public MemberDto(String memId, String memPw, String memMail, memPhone) {
+	public MemberDto(String memId, String memPw, String memMail, String memPhone) {
 		this.memId = memId;
-		this.mempw = memPw;
-		this.memEmail = memMail;
+		this.memPw = memPw;
+		this.memMail = memMail;
 		this.memPhone = memPhone;
 	}
-	
+
 	public String getMemId() {
 		return memId;
 	}
@@ -48,5 +49,5 @@ public class MemberDto {
 	public void setMemPhone(String memPhone) {
 		this.memPhone = memPhone;
 	}
-	
+
 }

@@ -10,7 +10,9 @@ public class MainClass {
 		Student student1 = new Student();
 		
 		IStudent student2 = new Student();
-	
+		
+		IFirefighter student3 = new Student();
+		student3.outFire();
 		
 		
 	}
